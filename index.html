@@ -1,0 +1,426 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Happy Birthday Aanu    
+</title> 
+<link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link 
+href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&famil
+y=Playfair+Display:wght@500;600;700&display=swap" 
+rel="stylesheet" 
+> 
+<link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+<!-- BACKGROUND --> 
+<div class="background">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="particles"></div>
+    <div class="flower-layer" aria-hidden="true"></div>
+
+<div class="decor-heart heart-top">♥</div>
+<div class="decor-heart heart-bottom">♥</div>
+
+</div>
+ 
+  <!-- ================= PASSWORD ================= --> 
+ 
+  <div id="passwordGate" class="password-screen"> 
+ 
+    <div class="password-box"> 
+ 
+      <div class="lock-icon">        </div> 
+ 
+      <span class="eyebrow"> 
+        A little surprise is waiting... 
+      </span> 
+ 
+      <h2>Unlock this    </h2> 
+ 
+      <p>Enter password to continue</p> 
+ 
+      <p class="hint">Hint: Your DOB</p> 
+ 
+      <input 
+        type="text" 
+        id="birthdayPassword" 
+        placeholder="DD/MM/YYYY" 
+        inputmode="numeric" 
+        maxlength="10" 
+        autocomplete="off" 
+      > 
+ 
+      <button id="unlockBtn" class="primary-btn"> 
+        Unlock     
+      </button> 
+ 
+      <p id="passwordError"></p> 
+ 
+    </div> 
+ 
+  </div> 
+ 
+ 
+  <!-- ================= MAIN WEBSITE ================= --> 
+ 
+  <main id="mainContent"> 
+ 
+    <!-- HERO --> 
+ 
+    <section class="hero section"> 
+ 
+      <div class="hero-inner"> 
+ 
+        <span class="eyebrow"> 
+          TODAY IS YOUR DAY      
+        </span> 
+ 
+        <h1> 
+          Happy Birthday, 
+          <span>Aanu</span>     
+        </h1> 
+ 
+        <p> 
+          Okay fine... you can continue now. 
+        </p> 
+ 
+        <button 
+          class="scroll-btn" 
+          data-scroll="memories" 
+        > 
+          Let's go     
+          <span>↓</span> 
+        </button> 
+ 
+      </div> 
+ 
+    </section> 
+ 
+<!-- ================= MEMORIES ================= --> 
+ 
+    <section 
+      class="section memories" 
+      id="memories" 
+    > 
+ 
+      <div class="section-heading"> 
+ 
+        <span class="eyebrow"> 
+          SOME FEW THINGS😚
+        </span> 
+ 
+        <h2> 
+          FROM ME TO YOUUUUUU
+        </h2> 
+ 
+      </div> 
+ 
+ 
+      <div class="video-gallery"> 
+ 
+        <button 
+          class="gallery-arrow prev" 
+          id="prevVideo" 
+          aria-label="Previous video" 
+        > 
+          ← 
+        </button> 
+ 
+ 
+        <div class="video-card"> 
+ 
+          <div class="video-number"> 
+            <span id="videoCurrent">01</span> 
+            / 
+            <span>02</span> 
+          </div> 
+ 
+ 
+          <video 
+            id="memoryVideo" 
+            controls 
+            playsinline 
+            preload="metadata" 
+          > 
+            <source 
+              src="videos/video1.mp4" 
+              type="video/mp4" 
+            > 
+          </video> 
+ 
+ 
+          <div class="video-caption"> 
+ 
+            <h3 id="videoTitle"> 
+              Memory no. 1     
+            </h3> 
+ 
+            <p id="videoDescription"> 
+              Just a little edit     . 
+            </p> 
+ 
+          </div> 
+ 
+        </div> 
+ 
+ 
+        <button 
+          class="gallery-arrow next" 
+          id="nextVideo" 
+          aria-label="Next video" 
+        > 
+          → 
+        </button> 
+ 
+      </div> 
+ 
+ 
+      <div 
+        class="dots" 
+        id="videoDots" 
+      > 
+ 
+        <button class="active" aria-label="Video 1"></button> 
+        <button aria-label="Video 2"></button> 
+
+ 
+      </div> 
+ 
+    </section> 
+
+<!-- ================= BIRTHDAY MAGAZINE ================= -->
+
+<section class="section magazine-section" id="magazine">
+
+  <div class="section-heading">
+    <span class="eyebrow">SPECIAL BIRTHDAY EDITION</span>
+    <h2>Made just for you</h2>
+  </div>
+
+  <div class="magazine-cover">
+
+    <img src="images/cover.jpg" alt="Aanu">
+
+    <div class="magazine-overlay">
+      <span class="magazine-small">THE SPECIAL BIRTHDAY EDITION</span>
+
+      <h2>THE<br>AANU<br>ISSUE</h2>
+
+      <p>One girl. Plenty of personality.</p>
+
+      <span class="magazine-date">EST. 2008 · DECEMBER EDITION</span>
+    </div>
+
+  </div>
+
+  <p class="magazine-note">
+    An entire edition dedicated to one unserious human being.
+  </p>
+
+  <button class="magazine-button" data-scroll="polaroidWall">
+    Explore the memories ↓
+  </button>
+
+</section>
+
+<!-- ================= POLAROID WALL ================= -->
+
+<section class="section polaroid-section" id="polaroidWall">
+
+  <div class="section-heading">
+    <span class="eyebrow">A LITTLE PHOTO COLLECTION</span>
+    <h2>Moments worth keeping.</h2>
+    <p>Because apparently, one picture wasn't enough 😂</p>
+  </div>
+
+  <div class="polaroid-wall">
+
+    <button class="polaroid" data-photo="images/polaroid-1.jpg">
+      <img src="images/polaroid-1.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-2.jpg">
+      <img src="images/polaroid-2.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-3.jpg">
+      <img src="images/polaroid-3.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-4.jpg">
+      <img src="images/polaroid-4.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-5.jpg">
+      <img src="images/polaroid-5.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-6.jpg">
+      <img src="images/polaroid-6.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-7.jpg">
+      <img src="images/polaroid-7.jpg" alt="Aanu">
+      
+    </button>
+
+    <button class="polaroid" data-photo="images/polaroid-8.jpg">
+      <img src="images/polaroid-8.jpg" alt="Aanu">
+      
+    </button>
+
+  </div>
+
+</section>
+
+<!-- PHOTO LIGHTBOX -->
+
+<div class="photo-lightbox" id="photoLightbox">
+  <button id="closePhoto" aria-label="Close">&times;</button>
+  <img id="lightboxImage" src="" alt="Expanded photograph">
+</div>
+
+
+
+
+ 
+    <!-- ================= LETTER ================= --> 
+ 
+    <section class="section letter-section"> 
+ 
+      <div class="section-heading"> 
+ 
+        <span class="eyebrow"> 
+          A LITTLE SOMETHING FROM ME 
+        </span> 
+ 
+        <h2> 
+          You have a letter        
+        </h2> 
+ 
+      </div> 
+ 
+ 
+      <div 
+        class="envelope-container" 
+        id="envelopeContainer" 
+      > 
+ 
+        <div 
+          class="envelope" 
+          id="envelope" 
+        > 
+ 
+          <div class="envelope-flap"></div> 
+ 
+          <div class="envelope-body"> 
+ 
+            <div class="envelope-label"> 
+              For You     
+            </div> 
+ 
+            <button 
+              class="letter-open-btn" 
+              id="letterBtn" 
+            > 
+              Open letter 
+            </button> 
+ 
+          </div> 
+ 
+        </div> 
+ 
+      </div> 
+ 
+ 
+      <article 
+        class="letter-card hidden" 
+        id="letterCard" 
+      > 
+ 
+        <div class="letter-top"> 
+ 
+          <span> 
+            Dear Aanu, 
+          </span> 
+ 
+          <span>   </span> 
+ 
+        </div> 
+ 
+ 
+        <div class="letter-text"> 
+ 
+          <p> 
+            Okayy umm, so this is actually going to be the first time writing an epistle by myself 
+without any chatgpt.. this is something from the bottom of my brain (yes I have brain). 
+          </p> 
+ 
+          <p> 
+            Omoo I don't even know where to start but I will start from somewhere. Out of 
+everyone I talk to in this school, you're actually the one I value the most and I'm glad I met 
+you... Jesus my brain is not braining       . Anyways I'll continue, I've known you for only a 
+year and it feels like I've known you for years. 
+          </p> 
+ 
+          <p> 
+            I just want to use this moment to appreciate you for being you and also
+            to let you know that you're my favorite person in RUN🌟 and trust me, i 
+            mean that fr. Last semester when you'll drag me to follow you to your classes        .. trust me, I 
+can't do that for any goddamn person, but because of how much I value you, I did. 
+          </p> 
+ 
+          <p> 
+            Umm what else.. ohh yess, I hope we get to make more memories, laugh at stupid 
+things and make fun of people 🥹 
+          </p> 
+ 
+          <p> 
+            Happy birthday Aanu    <br> 
+            Have a wonderful birthday      . You know I luff you sha      (I actually do   🌚    ) 
+          </p> 
+ 
+          <p> 
+            Aswrr to God if you did not cry, me and you go get issues oo     
+          </p> 
+ 
+        </div> 
+ 
+ 
+        <div class="letter-signature"> 
+          — From moi 
+        </div> 
+ 
+      </article> 
+ 
+    </section> 
+ 
+ 
+ 
+ 
+  </main> 
+ 
+ 
+<audio id="bgMusic" loop preload="auto"> 
+    <source src="audio/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" class="music-toggle">
+    ♫ Play Music
+</button>
+
+<!-- IMPORTANT: JS MUST BE AFTER ALL HTML ABOVE --> 
+<script src="script.js"></script> 
+
+</body> 
+</html> 
